@@ -1,5 +1,5 @@
-@use "./base/normalize";
-@use "./base/fonts";
-@use "./base/variables";
-@use "./base/utils";
-@use "./base/globals";
+@use './fonts';
+@use './globals';
+@use './normalize';
+@use './utils';
+@use './variables';
