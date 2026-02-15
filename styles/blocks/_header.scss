@@ -1,0 +1,50 @@
+@use "../helpers/" as *;
+@use "../variables" as v;
+
+.header {
+  background-color: v.$white-color;
+  display: flex;
+  justify-content: space-between;
+  border-radius: rem(16);
+
+  &__logo {
+    max-width: rem(160);
+    max-height: rem(57);
+    margin: rem(16) rem(0) rem(16) rem(16);
+  }
+  .nav {
+    margin-top: rem(30);
+    &__list {
+      display: flex;
+      column-gap: rem(24);
+      @include font("Inter-Medium", 500, rem(14));
+
+      &-link {
+        cursor: pointer;
+        color: v.$black-color;
+        transition: all 0.2s ease-in-out;
+        padding: rem(8);
+        &:hover {
+          @include font("Inter-Medium", 700, rem(14));
+        }
+      }
+    }
+  }
+
+  &__button {
+    max-width: rem(217);
+    max-height: rem(52);
+    background-color: v.$yellow-color;
+    border-radius: rem(16);
+    padding: rem(0) rem(32);
+    margin: rem(20) rem(20) rem(16) rem(0);
+    border-style: none;
+
+    @include font("Officinaserifboldosc", 700, rem(18));
+    letter-spacing: rem(0.05);
+    transition: all 0.3s ease;
+    &:hover {
+      background-color: v.$hover-color;
+    }
+  }
+}

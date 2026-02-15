@@ -1,2 +1,11 @@
 @use './helpers/' as *;
+@use './variables' as v;
 
+body{
+    background-color: v.$main-bg-color;
+
+    .container{
+        max-width: v.$width-laptop-container;
+        margin: rem(32) rem(64) rem(16) rem(64);
+    }
+}

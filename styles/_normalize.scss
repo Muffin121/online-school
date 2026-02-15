@@ -141,6 +141,10 @@ body {
 /**
   Нормализация высоты элемента ссылки при его инспектировании в DevTools
  */
+
+a{
+  text-decoration: none;
+} 
 a:where([class]) {
   display: inline-flex;
 }

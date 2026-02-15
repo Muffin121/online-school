@@ -20,6 +20,14 @@
   font-style: normal;
   font-display: swap;
 }
+body {
+  background-color: #F2F3F5;
+}
+body .container {
+  max-width: 82rem;
+  margin: 2rem 4rem 1rem 4rem;
+}
+
 /**
   Нормализация блочной модели
  */
@@ -159,6 +167,10 @@ body {
 /**
   Нормализация высоты элемента ссылки при его инспектировании в DevTools
  */
+a {
+  text-decoration: none;
+}
+
 a:where([class]) {
   display: inline-flex;
 }
@@ -202,6 +214,55 @@ svg * {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+.header {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 1rem;
+}
+.header__logo {
+  max-width: 10rem;
+  max-height: 3.5625rem;
+  margin: 1rem 0rem 1rem 1rem;
+}
+.header .nav {
+  margin-top: 1.875rem;
+}
+.header .nav__list {
+  display: flex;
+  column-gap: 1.5rem;
+  font-family: "Inter-Medium";
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+.header .nav__list-link {
+  cursor: pointer;
+  color: #212124;
+  transition: all 0.2s ease-in-out;
+  padding: 0.5rem;
+}
+.header .nav__list-link:hover {
+  font-family: "Inter-Medium";
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+.header__button {
+  max-width: 13.5625rem;
+  max-height: 3.25rem;
+  background-color: #FFE852;
+  border-radius: 1rem;
+  padding: 0rem 2rem;
+  margin: 1.25rem 1.25rem 1rem 0rem;
+  border-style: none;
+  font-family: "Officinaserifboldosc";
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.003125rem;
+  transition: all 0.3s ease;
+}
+.header__button:hover {
+  background-color: #d4c249;
 }
 
 /*# sourceMappingURL=main.css.map */
